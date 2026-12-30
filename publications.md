@@ -8,7 +8,7 @@ Copies of many of these publications are available [upon request](https://www.am
 
 Banzhaf, W., L. Spector, and L. Sheneman, editors. 2019\. _Genetic Programming Theory and Practice XVI_. New York: Springer.
 
-Spector, L. 2004/2007\. _Automatic Quantum Computer Programming: A Genetic Programming Approach_. Boston, MA: Kluwer Academic Publishers. (Paperback edition published by Springer Science+Business Media, 2007). ([Cover, ordering information and links](files/aqcp/))
+Spector, L. 2004/2007\. _Automatic Quantum Computer Programming: A Genetic Programming Approach_. Boston, MA: Kluwer Academic Publishers. (Paperback edition published by Springer Science+Business Media, 2007). ([Cover, ordering information and links](aqcp/))
 
 Deb, K., R. Poli, W. Banzhaf, H-G Beyer, E. Burke, P. Darwen, D. Dasgupta, D. Floreano, J. Foster, M. Harman, O. Holland, P. Lanzi, L. Spector, A. Tettemanzi, D. Thierens and A. Tyrrell, editors. 2004\. _Proceedings of the Genetic and Evolutionary Computation Conference, GECCO-2004._ Lecture Notes in Computer Science, Vol. 3102-3103, Springer-Verlag. 
 
