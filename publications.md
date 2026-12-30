@@ -16,7 +16,7 @@ Spector, L., E. Goodman, A. Wu, W.B. Langdon, H.-M. Voigt, M. Gen, S. Sen, M. Do
 
 Whitley, D., D. Goldberg, E. Cantu-Paz, L. Spector, I. Parmee, and H.-G. Beyer, editors. 2000\. _Proceedings of the Genetic and Evolutionary Computation Conference, GECCO-2000._ San Francisco, CA: Morgan Kaufmann Publishers.
 
-Spector, L., U.-M. O'Reilly, W. Langdon, and P. Angeline, editors. 1999. _Advances in Genetic Programming, Volume 3_. Cambridge, MA: MIT Press. ([MIT Press page](http://mitpress.mit.edu/book-home.tcl?isbn=0262194236), [list of chapters and text from the Introduction](http://www.cs.bham.ac.uk/%7Ewbl/aigp3/))
+Spector, L., U.-M. O'Reilly, W. Langdon, and P. Angeline, editors. 1999. _Advances in Genetic Programming, Volume 3_. Cambridge, MA: MIT Press.
 
 * * *
 
