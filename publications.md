@@ -35,7 +35,7 @@ Saini, A. K., and Spector, L. 2020\. Using Modularity Metrics as Design Features
 
 Pantrdige, E., Helmuth, T., and Spector, L. 2020\. Comparison of Linear Genome Representations For Software Synthesis. In <span style="font-style: italic;">Genetic Programming Theory and Practice XVII</span>. New York: Springer. pp. 255-274\. ([pdf](https://lspector.github.io/files/GPTP_2019_Plush_Plushy_preprint.pdf))  
 
-Metevier, B., A. K. Saini, and L. Spector. 2019\. Lexicase Selection Beyond Genetic Programming. In _Genetic Programming Theory and Practice XVI_, edited by W. Banzhaf, L. Spector, and L. Sheneman. New York: Springer. ([pdf](http://faculty.hampshire.edu/lspector/pubs/lexicase-beyond-gp-preprint.pdf))
+Metevier, B., A. K. Saini, and L. Spector. 2019\. Lexicase Selection Beyond Genetic Programming. In _Genetic Programming Theory and Practice XVI_, edited by W. Banzhaf, L. Spector, and L. Sheneman. New York: Springer. ([pdf](https:/lspector.github.io/files/lexicase-beyond-gp-preprint.pdf))
 
 Spector, L., W. La Cava, S. Shanabrook, T. Helmuth, and E. Pantridge. 2018\. Relaxations of Lexicase Parent Selection. In _Genetic Programming Theory and Practice XV_, edited by W. Banzhaf, R. S. Olson, W. Tozier, and R. Riolo. New York: Springer, pp. 105-120\. ([pdf](http://faculty.hampshire.edu/lspector/pubs/relaxations-of-lexicase-preprint.pdf))
 
