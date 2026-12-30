@@ -12,7 +12,7 @@ Spector, L. 2004/2007\. _Automatic Quantum Computer Programming: A Genetic Progr
 
 Deb, K., R. Poli, W. Banzhaf, H-G Beyer, E. Burke, P. Darwen, D. Dasgupta, D. Floreano, J. Foster, M. Harman, O. Holland, P. Lanzi, L. Spector, A. Tettemanzi, D. Thierens and A. Tyrrell, editors. 2004\. _Proceedings of the Genetic and Evolutionary Computation Conference, GECCO-2004._ Lecture Notes in Computer Science, Vol. 3102-3103, Springer-Verlag. 
 
-Spector, L., E. Goodman, A. Wu, W.B. Langdon, H.-M. Voigt, M. Gen, S. Sen, M. Dorigo, S. Pezeshk, M. Garzon, and E. Burke, editors. 2001\. _Proceedings of the Genetic and Evolutionary Computation Conference, GECCO-2001._ San Francisco, CA: Morgan Kaufmann Publishers. ([Cover](http://faculty.hampshire.edu/lspector/geccocover.jpg), [description and ordering information](http://www.mkp.com/books_catalog/catalog.asp?ISBN=1-55860-774-9))
+Spector, L., E. Goodman, A. Wu, W.B. Langdon, H.-M. Voigt, M. Gen, S. Sen, M. Dorigo, S. Pezeshk, M. Garzon, and E. Burke, editors. 2001\. _Proceedings of the Genetic and Evolutionary Computation Conference, GECCO-2001._ San Francisco, CA: Morgan Kaufmann Publishers. ([Cover](https://lspector.github.io/files/geccocover.jpg), [description and ordering information](http://www.mkp.com/books_catalog/catalog.asp?ISBN=1-55860-774-9))
 
 Whitley, D., D. Goldberg, E. Cantu-Paz, L. Spector, I. Parmee, and H.-G. Beyer, editors. 2000\. _Proceedings of the Genetic and Evolutionary Computation Conference, GECCO-2000._ San Francisco, CA: Morgan Kaufmann Publishers.
 
