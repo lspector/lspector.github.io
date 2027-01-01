@@ -480,7 +480,7 @@ Spector, L., and A. Alpern. 1995\. Induction and Recapitulation of Deep Musical 
 
 Spector, L. 1994\. Artificial Intelligence as the Liberal Arts of Computer Science. In _Working Notes of the AAAI Fall Symposium on Improving the Instruction of Introductory AI._ The American Association for Artificial Intelligence. pp. 31-33.
 
-Spector, L. 1992\. Supervenience in Dynamic-World Planning, Doctoral dissertation. CS-TR-2899, UMIACS-TR-92-55, Department of Computer Science, University of Maryland. ([Description and availability](http://faculty.hampshire.edu/lspector/pubs/diss-description.html))
+Spector, L. 1992\. Supervenience in Dynamic-World Planning, Doctoral dissertation. CS-TR-2899, UMIACS-TR-92-55, Department of Computer Science, University of Maryland. ([Description and availability](https://lspector.github.io/files/diss-description.html))
 
 Spector, L., B. Andersen, J. Hendler, B. Kettler, E. Schwartzman, C. Woods, and M. Evett. 1992\. Knowledge Representation in PARKA - Part 2: Experiments, Analysis, and Enhancements. CS-TR-2837, UMIACS-TR-92-16, Department of Computer Science, University of Maryland.
 
